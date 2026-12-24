@@ -17,7 +17,7 @@ Food, growth, and score updates are not implemented yet.
 Install NASM, then run this from the project directory:
 
 ```sh
-nasm -f bin interface.asm -o interface.com
+nasm -f bin snake.asm -o snake.com
 ```
 
 ## Run in DOSBox-X
@@ -27,7 +27,7 @@ At the DOSBox-X prompt, mount this project directory and launch the program:
 ```text
 mount c "/Users/erik/Desktop/Snake-Assembly-Game"
 c:
-interface.com
+snake.com
 ```
 
-Use the up/down arrows to select a menu item and Enter to choose it. During the game, use the arrow keys to steer and Esc to return to the menu. Recompile after changing `interface.asm` so DOSBox-X runs the latest `interface.com`.
+Use the up/down arrows to select a menu item and Enter to choose it. During the game, use the arrow keys to steer and Esc to return to the menu. Recompile after changing `snake.asm` so DOSBox-X runs the latest `snake.com`.
